@@ -63,17 +63,3 @@ Source: projects.txt
 * How conversational memory improves user experience
 
 * The importance of well-structured documents for retrieval accuracy
-
-## Future Improvements
-If I were to extend this project, I would:
-
-* Add metadata-based filtering (education, projects, GitHub, etc.)
-
-* Implement automatic source citation formatting
-
-* Add a Streamlit or Gradio UI
-
-* Evaluate retrieval quality using test queries
-
-* Introduce document versioning and updates
-
