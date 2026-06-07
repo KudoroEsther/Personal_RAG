@@ -3,4 +3,5 @@ __pycache__/
 .env
 .env.*
 chroma_db/
+documents/
 .ipynb_checkpoints/

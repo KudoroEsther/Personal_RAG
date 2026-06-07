@@ -8,6 +8,8 @@ The goal of the system is to act as a personal AI assistant that can accurately 
 ## Documents Used
 The system uses two main documents sources; LinkedIn-based documents and GitHub-based documents. The LinkedIn-based documents such as about_me.txt and education.txt represent my professional and academic background making ideal for grounded question and answering. The GitHub-based documents consists of files like github_overview.txt, repo_all_tasks.txt which reflect my practical coding experience, and allows the RAG system to answwer questions about my coding experience, learning progression, and Practical ML and python skills.
 
+> Important: `documents/` is expected to be populated locally and is not committed to version control. Add your document files in `documents/` before running the system.
+
 ## How to Run the System
 1. **Install dependencies**
 ```bash
